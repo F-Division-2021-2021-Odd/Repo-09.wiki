@@ -4,6 +4,6 @@
 |----|---------|-----|-----|-----|-----|
 |01|ON/OFF|
 |02|Sensing the food|
-|03|process completion|
-|04|dispensing|
-|05|food dispenser|
+|03|Process completion|
+|04|Dispensing|
+|05|Food dispenser|
