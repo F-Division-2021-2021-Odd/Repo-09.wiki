@@ -1,5 +1,5 @@
 # 2.5 Establishing Means
-## # Morphological Chart# 
+## # Morphological Chart
 |SINO|FUNCTIONS|MEAN1|MEAN2|MEAN3|MEAN4|
 |----|---------|-----|-----|-----|-----|
 |1|ON/OFF| 
