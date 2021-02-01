@@ -1,5 +1,6 @@
-## NEED STATEMENTS
+#  Need Statement
 ## PET FEEDING BOT
+While many are interested in raising pets, people are also becoming busy with their routine jobs. And because of which many are forgetting to feed their pets on time. This is affecting the growth of the pets. NH industries is looking this as an opportunity to come up with an automated pet feeding machine to help out society. The pets being considered are  of different types like fishes, dogs, cats etc.
 
 # Question and Answer
 |Sl.no |Questions |Answers |Objective/Constraint/Function |
@@ -31,6 +32,5 @@
 
 ## PROBLEM DEFINATION
 DESIGN A AUTOMATIC PET FEEDING MACHINE,WHICH IS FIXED,HYGIENIC AND USERFRIENDLY.MACHINE MUST NOT BE EXCEED 5 CUBIC FEET AND WEIGHT OF MACHINE SHOULD BE LESS THAN 2KG,SHOULD BE ABLE TO FEED 4 TIMES PER DAY.THE COST OF MACHINE SHOULD NOT EXCEED RS 3000 AND MACHINE SHOULD HAVE THE CAPACITY TO STORE THE FOOD UPTO 1KG.MACHINE SHOULD INDICATE THE FOOD LEVEL.MATERIALS USED TO BUILT MACHINE SHOULD BE NON TOXIC.MACHINE SHOULD FEED THE PET ACCORDING TO THE TIME HAS FIXED.
-|
 
-## 
+
