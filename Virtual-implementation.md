@@ -22,6 +22,7 @@ circuit diagram
 T=MgR
  =3x9.8x9.5x10^-2
  =3Nm
+
 Motor rpm=30 (300mA/at 12V)
 
 2. Battery Sizing
@@ -29,3 +30,13 @@ Motor rpm=30 (300mA/at 12V)
 a. DC Motor-300mA
            =300x1.2
            =360
+
+
+b. Arduino-40mA
+          =40x1.2
+          =48
+
+
+c.IR Sensor-20mA
+           =20x1.2
+           =24
