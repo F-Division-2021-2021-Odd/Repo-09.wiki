@@ -18,12 +18,14 @@ circuit diagram
 # Motor Sizing and Battery Sizing
 
 1. Motor Sizing
+
 T=MgR
  =3x9.8x9.5x10^-2
  =3Nm
 Motor rpm=30 (300mA/at 12V)
 
 2. Battery Sizing
+
 a. DC Motor-300mA
            =300x1.2
            =360
